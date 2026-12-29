@@ -1,0 +1,39 @@
+Day 4 – Command Prompt (CMD) Practice
+1. Introduction to Command Prompt
+- Learned what Windows Command Prompt (CMD) is.
+- Understood how to open CMD in Windows.
+- Learned that CMD allows users to interact with the computer using text commands.
+2. Basic CMD Commands
+Practised the following commands:
+Command	Purpose
+dir	Displays files and folders
+cd	Changes the current directory
+mkdir	Creates a new folder
+rmdir	Removes an empty folder
+cls	Clears the command screen
+echo	Displays or writes text
+type	Displays file contents
+ren	Renames a file or folder
+copy	Copies files
+del	Deletes a file
+3. Folder Creation Using CMD
+- Created a folder using the mkdir command.
+- Used the cd command to enter a folder.
+- Used the dir command to view folder contents.
+- Practised moving between directories.
+4. File Creation and Management
+- Created a text file using the echo command.
+- Viewed file contents using the type command.
+- Renamed files using the ren command.
+- Practised basic file management through CMD.
+5. Practical Exercise
+- Created a folder named TECHgium.
+- Created a subfolder named Day4.
+- Created a text file named notes.txt.
+- Renamed the file to day4.txt.
+- Checked the folder contents using CMD.
+6. Learning Evidence
+- Recorded the CMD commands used.
+- Saved screenshots of command execution.
+- Documented the practical exercises in Day 4 learning notes.
+Learning Outcome: Gained practical knowledge of Windows Command Prompt, basic commands, directory navigation, and file management
