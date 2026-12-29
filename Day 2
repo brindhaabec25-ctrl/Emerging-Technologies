@@ -1,0 +1,28 @@
+Day 2 – Software Installation
+1. Introduction to Software Tools
+- Learned about software development tools.
+- Understood the purpose of Python, VS Code, and Git.
+- Studied how these tools help in programming and project development.
+2. Python Installation
+- Installed Python on my computer.
+- Learned about the Python programming environment.
+- Verified the installation using the command python --version.
+3. VS Code Installation
+- Installed Visual Studio Code.
+- Learned how to open and use the VS Code editor.
+- Understood how to create and save Python files.
+4. Git Installation
+- Installed Git for version control.
+- Learned the basic purpose of Git.
+- Understood how Git helps track project changes.
+5. Lab Safety Rules
+- Learned to maintain a clean workspace.
+- Understood the importance of safe computer usage.
+- Learned to download software from trusted sources.
+- Practised saving files properly.
+6. Practical Exercise
+- Created a simple Python program.
+- Used the print() function to display messages.
+- Used the input() function to receive user input.
+- Executed the program and checked the output.
+Learning Outcome: Gained practical knowledge of installing and using Python, VS Code, and Git.
